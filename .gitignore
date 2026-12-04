@@ -3,3 +3,4 @@
 Large_Data_Processing_R/data_format/data/*
 __pycache__/
 .vscode
+.ipynb_checkpoints/
